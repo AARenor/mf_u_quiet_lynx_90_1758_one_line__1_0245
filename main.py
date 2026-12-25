@@ -6,7 +6,7 @@ TEXT = "80g beef patty, 2 min/side; American cheese, soft bun, pickles, diced on
 
 
 def output_dir() -> Path:
-    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR", os.environ.get("OUTPUT_DIR", "/output")))
 
 
 def main() -> None:
